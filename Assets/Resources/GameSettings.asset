@@ -1,0 +1,189 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4222a697a4231014998aff6576ba5e23, type: 3}
+  m_Name: GameSettings
+  m_EditorClassIdentifier: StackTowerRush.Runtime::StackTowerRush.Data.GameSettings
+  initialBlockWidth: 3
+  blockHeight: 0.3
+  initialBlockDepth: 2
+  blockBevelSize: 0.064
+  baseMoveSpeed: 2.65
+  maxMoveSpeed: 7.25
+  moveBoundsPadding: 0.58
+  difficultyCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0.8
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 5
+      value: 0.14
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 10
+      value: 0.32
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 20
+      value: 0.6
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 30
+      value: 0.84
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 50
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnHeightOffset: 0.35
+  dropDuration: 0.06
+  perfectThreshold: 0.1
+  goodOverlapRatio: 0.78
+  minValidOverlap: 0.025
+  normalPlacementScore: 1
+  goodPlacementScore: 2
+  perfectPlacementScore: 5
+  comboBonusStep: 5
+  maxComboBonusMultiplier: 6
+  milestoneLayerInterval: 10
+  gemsPerMilestone: 2
+  collectibleSpawnEveryNLayers: 5
+  collectibleGemReward: 3
+  fragmentOutwardImpulse: 3.1
+  fragmentUpwardImpulse: 1.15
+  fragmentTorque: 7
+  fragmentLifetime: 2.3
+  cameraOffset: {x: 9.4, y: 4.7, z: -9.4}
+  cameraFollowSmoothTime: 0.22
+  cameraLookAheadY: 0.9
+  normalLandingShake: 0.045
+  perfectLandingShake: 0.13
+  shakeDuration: 0.14
+  milestoneZoomPunch: 2.8
+  gameOverSlowMoScale: 0.45
+  gameOverSlowMoDuration: 0.35
+  skins:
+  - id: neon
+    displayName: Neon
+    gemCost: 0
+    previewAccent: {r: 1, g: 0.18039216, b: 0.6156863, a: 1}
+    emissionIntensity: 0.58
+    metallic: 0.15
+    smoothness: 0.88
+    colors:
+    - {r: 1, g: 0.18039216, b: 0.6156863, a: 1}
+    - {r: 0, g: 0.90588236, b: 1, a: 1}
+    - {r: 1, g: 0.8392157, b: 0, a: 1}
+    - {r: 0.6039216, g: 0, b: 1, a: 1}
+    - {r: 1, g: 0.47843137, b: 0, a: 1}
+    - {r: 0.4862745, g: 1, b: 0, a: 1}
+    - {r: 0, g: 0.4, b: 1, a: 1}
+    - {r: 0.9607843, g: 0.96862745, b: 1, a: 1}
+  - id: candy
+    displayName: Candy
+    gemCost: 20
+    previewAccent: {r: 1, g: 0.43137255, b: 0.78039217, a: 1}
+    emissionIntensity: 0.45
+    metallic: 0.08
+    smoothness: 0.92
+    colors:
+    - {r: 1, g: 0.43137255, b: 0.78039217, a: 1}
+    - {r: 0.43529412, g: 0.90588236, b: 1, a: 1}
+    - {r: 1, g: 0.8784314, b: 0.4, a: 1}
+    - {r: 0.78039217, g: 0.49019608, b: 1, a: 1}
+    - {r: 1, g: 0.62352943, b: 0.40784314, a: 1}
+    - {r: 0.53333336, g: 0.96862745, b: 0.60784316, a: 1}
+    - {r: 0.4509804, g: 0.65882355, b: 1, a: 1}
+    - {r: 1, g: 0.95686275, b: 0.98039216, a: 1}
+  - id: ocean
+    displayName: Ocean
+    gemCost: 35
+    previewAccent: {r: 0, g: 0.90588236, b: 1, a: 1}
+    emissionIntensity: 0.55
+    metallic: 0.22
+    smoothness: 0.9
+    colors:
+    - {r: 0, g: 0.90588236, b: 1, a: 1}
+    - {r: 0, g: 0.6, b: 1, a: 1}
+    - {r: 0, g: 1, b: 0.7019608, a: 1}
+    - {r: 0.24705882, g: 0.31764707, b: 1, a: 1}
+    - {r: 0.36078432, g: 0.88235295, b: 0.9019608, a: 1}
+    - {r: 0.47843137, g: 0.36078432, b: 1, a: 1}
+    - {r: 0.078431375, g: 0.72156864, b: 0.6509804, a: 1}
+    - {r: 0.8784314, g: 0.98039216, b: 1, a: 1}
+  - id: sunset
+    displayName: Sunset
+    gemCost: 50
+    previewAccent: {r: 1, g: 0.47843137, b: 0, a: 1}
+    emissionIntensity: 0.55
+    metallic: 0.16
+    smoothness: 0.88
+    colors:
+    - {r: 1, g: 0.18039216, b: 0.3882353, a: 1}
+    - {r: 1, g: 0.41960785, b: 0.20784314, a: 1}
+    - {r: 1, g: 0.7176471, b: 0.011764706, a: 1}
+    - {r: 0.7882353, g: 0.09411765, b: 0.2901961, a: 1}
+    - {r: 0.6156863, g: 0.30588236, b: 0.8666667, a: 1}
+    - {r: 1, g: 0.61960787, b: 0, a: 1}
+    - {r: 0.9843137, g: 0.3372549, b: 0.02745098, a: 1}
+    - {r: 1, g: 0.9411765, b: 0.85882354, a: 1}
+  - id: emerald
+    displayName: Emerald
+    gemCost: 75
+    previewAccent: {r: 0.4862745, g: 1, b: 0, a: 1}
+    emissionIntensity: 0.6
+    metallic: 0.25
+    smoothness: 0.91
+    colors:
+    - {r: 0.4862745, g: 1, b: 0, a: 1}
+    - {r: 0, g: 0.9607843, b: 0.627451, a: 1}
+    - {r: 0, g: 0.8509804, b: 0.9607843, a: 1}
+    - {r: 0.6666667, g: 0.8, b: 0, a: 1}
+    - {r: 0.18039216, g: 0.76862746, b: 0.7137255, a: 1}
+    - {r: 1, g: 0.8392157, b: 0.039215688, a: 1}
+    - {r: 0.023529412, g: 0.8392157, b: 0.627451, a: 1}
+    - {r: 0.9137255, g: 1, b: 0.8980392, a: 1}
